@@ -6,14 +6,16 @@ A Retrieval-Augmented Generation (RAG) system that answers questions about TNPSC
 
 ## Pipeline
 
-```
-PDFs ──extract_pdf.py──▶ extracted_text/ ──chunk_text.py──▶ chunks/ ──embending.py──▶ embeddings/
-                                                                                          │
-                                                                                          ▼
-                                                                      rag_core.py (BM25 + FAISS hybrid retrieval)
-                                                                                          │
-                                                                                          ▼
-                                                                  rag_system_claude.py (Claude generation)
+```mermaid
+flowchart LR
+    PDFs[TNPSC PDFs] --> Extract["extract_pdf.py"]
+    Extract --> Text[("extracted_text/")]
+    Text --> Chunk["chunk_text.py"]
+    Chunk --> Chunks[("chunks/")]
+    Chunks --> Embed["embending.py"]
+    Embed --> Embeddings[("embeddings/")]
+    Embeddings --> Retrieve["rag_core.py<br/>BM25 + FAISS hybrid retrieval"]
+    Retrieve --> Generate["rag_system_claude.py<br/>Claude generation"]
 ```
 
 | Stage | Script | What it does |
