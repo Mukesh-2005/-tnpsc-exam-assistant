@@ -1,0 +1,14 @@
+{
+  "BM25": {
+    "precision_at_5": 0.38,
+    "mrr": 0.52
+  },
+  "Vector": {
+    "precision_at_5": 0.5,
+    "mrr": 0.6
+  },
+  "Hybrid": {
+    "precision_at_5": 0.38,
+    "mrr": 0.52
+  }
+}

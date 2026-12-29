@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.deepeval/
+.claude/
+
+# Generated pipeline output (regenerate via extract_pdf.py -> chunk_text.py -> embending.py)
+extracted_text/
+chunks/
+embeddings/
+pdfs/
+source_urls.json

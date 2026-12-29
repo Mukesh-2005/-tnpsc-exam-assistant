@@ -1,0 +1,80 @@
+{
+  "total_questions": 5,
+  "approaches": [
+    "v1",
+    "v2"
+  ],
+  "api_calls_allowed": 20,
+  "questions": {
+    "1": {
+      "question": "What is the maximum age limit for Group I Services as on 01.07.2024?",
+      "expected": "34 years",
+      "answers": {
+        "v1": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        },
+        "v2": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        }
+      }
+    },
+    "3": {
+      "question": "What is the preliminary exam date for Group I Services?",
+      "expected": "13.07.2024",
+      "answers": {
+        "v1": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        },
+        "v2": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        }
+      }
+    },
+    "11": {
+      "question": "What is the key difference in maximum age between Group I and Group IV services for general category?",
+      "expected": "Group I: 34 years, Group IV: 32 years",
+      "answers": {
+        "v1": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        },
+        "v2": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        }
+      }
+    },
+    "21": {
+      "question": "How does the syllabus structure differ between Group I Main and Group II Main?",
+      "expected": "Group I has 4 papers (750 marks), Group II has 2 papers",
+      "answers": {
+        "v1": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        },
+        "v2": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        }
+      }
+    },
+    "19": {
+      "question": "What is the exact number of reservation percentage for Backward Class (BC) in Group I Services?",
+      "expected": "26.5%",
+      "answers": {
+        "v1": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        },
+        "v2": {
+          "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': ",
+          "correct": false
+        }
+      }
+    }
+  }
+}

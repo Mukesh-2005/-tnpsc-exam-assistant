@@ -1,0 +1,548 @@
+{
+  "total_questions": 60,
+  "method": "v2_expanded",
+  "questions": [
+    {
+      "Q_ID": 1,
+      "Category": "Exact-Term",
+      "Question": "What is the maximum age limit for Group I Services as on 01.07.2024?",
+      "Generated_Answer": "Based on the provided documents, there is",
+      "Expected_Answer": "34 years (35 years for ACCT with B.L. degree)",
+      "Correct": false,
+      "Confidence": 0.21298742294311523
+    },
+    {
+      "Q_ID": 2,
+      "Category": "Exact-Term",
+      "Question": "How many total vacancies are notified for Group I Services (Notification 4/2024)?",
+      "Generated_Answer": "Based on the provided documents, the total number of vacancies notified for Group I Services (Notification 4/2024) is not mentioned.",
+      "Expected_Answer": "90 vacancies across 7 posts",
+      "Correct": false,
+      "Confidence": 0.9398476481437683
+    },
+    {
+      "Q_ID": 3,
+      "Category": "Exact-Term",
+      "Question": "What is the preliminary exam date for Group I Services?",
+      "Generated_Answer": "Error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman",
+      "Expected_Answer": "13.07.2024, 09:30 AM - 12:30 PM",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 4,
+      "Category": "Exact-Term",
+      "Question": "What is the passing score for Tamil Eligibility Test in Group I Main exam?",
+      "Generated_Answer": " centers for Group II and IIA Services Main Examination.",
+      "Expected_Answer": "40 marks (minimum qualifying)",
+      "Correct": false,
+      "Confidence": 0.4680124521255493
+    },
+    {
+      "Q_ID": 5,
+      "Category": "Exact-Term",
+      "Question": "How many papers are there in Group I Main examination?",
+      "Generated_Answer": "Based on the provided documents, the Group I",
+      "Expected_Answer": "4 papers (Paper I-IV) + Interview",
+      "Correct": false,
+      "Confidence": 0.5756394863128662
+    },
+    {
+      "Q_ID": 6,
+      "Category": "Exact-Term",
+      "Question": "What is the total marks for Group I Main exam (written + interview)?",
+      "Generated_Answer": "**STEP-BY-STEP REASONING:**\n1. **Most relevant document:** Document [5: `04_2024_GRP1_ENG_.pdf`] (Section 6.2: Main Examination",
+      "Expected_Answer": "850 marks (750 written + 100 interview)",
+      "Correct": false,
+      "Confidence": 0.2953164875507355
+    },
+    {
+      "Q_ID": 7,
+      "Category": "Exact-Term",
+      "Question": "When is the next Group I exam scheduled according to Annual Planner 2026?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Notification: 23.06.2026, Exam commencement: 06.09.2026",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 8,
+      "Category": "Exact-Term",
+      "Question": "What is the minimum qualifying score for General Studies in Group I Preliminary exam for SC/ST category?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "90 marks",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 9,
+      "Category": "Exact-Term",
+      "Question": "How many days of examination for Group IV Services as per Annual Planner?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "1 day",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 10,
+      "Category": "Exact-Term",
+      "Question": "What is the height requirement for DSP (Male) in Group I Services?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "165 cm with 86 cm chest (normal) + 5 cm expansion",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 11,
+      "Category": "Exact-Term",
+      "Question": "What is the maximum age limit for Group IV Services?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "32 years",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 12,
+      "Category": "Exact-Term",
+      "Question": "What is the exam fee for Group I Preliminary?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Rs. 100",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 13,
+      "Category": "Exact-Term",
+      "Question": "How many posts of Deputy Secretary are vacated in Group I?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "2 posts",
+      "Correct": true,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 14,
+      "Category": "Exact-Term",
+      "Question": "What is the age relaxation for SC/ST candidates in Group I?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "5 years",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 15,
+      "Category": "Exact-Term",
+      "Question": "What is the cut-off date for calculating age in Group I Services?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "01.07.2024",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 16,
+      "Category": "Multi-Hop",
+      "Question": "What is the key difference in maximum age between Group I and Group IV services for general category?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I: 34 years, Group IV: 32 years",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 17,
+      "Category": "Multi-Hop",
+      "Question": "Which examination has higher total written marks: Group I Main or Group II Main?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I: 750 marks, Group II: 300 marks",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 18,
+      "Category": "Multi-Hop",
+      "Question": "How does the preliminary exam qualification percentage for SC/ST differ between Group I and Group II?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I: 90 marks, Group II: varies by classification",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 19,
+      "Category": "Multi-Hop",
+      "Question": "Which group allows higher age relaxation for SC/ST candidates: Group I or Group II?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Both allow approximately +5 years",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 20,
+      "Category": "Multi-Hop",
+      "Question": "Comparing Group I and Group IV exam fees, what is the total cost for both Preliminary exams?",
+      "Generated_Answer": "Based on the provided documents:\n\n*",
+      "Expected_Answer": "Rs. 200 total (100 + 100)",
+      "Correct": false,
+      "Confidence": 0.25696372985839844
+    },
+    {
+      "Q_ID": 21,
+      "Category": "Multi-Hop",
+      "Question": "Which Group has more papers in Main exam: Group I or Group II?",
+      "Generated_Answer": "Based on the provided documents:\n\n**Group I** has",
+      "Expected_Answer": "Group I has 4 papers, Group II has 2 papers",
+      "Correct": false,
+      "Confidence": 0.5691838264465332
+    },
+    {
+      "Q_ID": 22,
+      "Category": "Multi-Hop",
+      "Question": "What is the difference in total marks between Group I Main and Group II Main?",
+      "Generated_Answer": "Based on the provided documents, there is no information regarding the total marks",
+      "Expected_Answer": "Group I: 850 marks, Group II: 400 marks",
+      "Correct": false,
+      "Confidence": 0.5234922170639038
+    },
+    {
+      "Q_ID": 23,
+      "Category": "Multi-Hop",
+      "Question": "How does the interview marks differ between Group I and Group II?",
+      "Generated_Answer": "Based on the provided documents:\n\n* **Group I Services",
+      "Expected_Answer": "Group I: 100 marks, Group II: 100 marks (same)",
+      "Correct": false,
+      "Confidence": 0.43097397685050964
+    },
+    {
+      "Q_ID": 24,
+      "Category": "Multi-Hop",
+      "Question": "Which exam is held first: Group I Prelim or Group IV Prelim?",
+      "Generated_Answer": "Based on the provided documents, there is no information regarding the examination dates or",
+      "Expected_Answer": "Group I is held first (13.07.2024)",
+      "Correct": false,
+      "Confidence": 0.38576990365982056
+    },
+    {
+      "Q_ID": 25,
+      "Category": "Multi-Hop",
+      "Question": "Between Group I and Group IV, which has higher qualifying marks for Prelim?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I: 90 marks for SC/ST, Group IV: varies",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 26,
+      "Category": "Hallucination-Risk",
+      "Question": "According to Section 2.1 of Notification No. 4/2024, what is the minimum educational qualification for Deputy Collector post?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Degree from University incorporated by Act of Central/State Legislature",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 27,
+      "Category": "Hallucination-Risk",
+      "Question": "What does the Selection Schedule (as of 31.07.2026) state about the counselling status for Group I Services exam?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Counselling completed",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 28,
+      "Category": "Hallucination-Risk",
+      "Question": "According to the Annual Planner, on what exact date will the notification for Group IV Services 2026 be released?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "06.10.2026",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 29,
+      "Category": "Hallucination-Risk",
+      "Question": "What is the exact number of reservation percentage for Backward Class (BC) in Group I Services?",
+      "Generated_Answer": "Based on the provided documents, the exact reservation percentage for Backward",
+      "Expected_Answer": "26.5%",
+      "Correct": false,
+      "Confidence": 0.7529799342155457
+    },
+    {
+      "Q_ID": 30,
+      "Category": "Hallucination-Risk",
+      "Question": "Which examination according to Selection Schedule has results NOT published due to High Court interim order?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Combined Technical Services Exam (Interview posts)-II",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 31,
+      "Category": "Hallucination-Risk",
+      "Question": "What is the exact reservation percentage for ST (Scheduled Tribe) in Group I?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "8%",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 32,
+      "Category": "Hallucination-Risk",
+      "Question": "According to guidelines, what is the maximum age relaxation for OBC candidates?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "3 years",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 33,
+      "Category": "Hallucination-Risk",
+      "Question": "What is the exact percentage of Destitute Widow (DW) reservation?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "1%",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 34,
+      "Category": "Hallucination-Risk",
+      "Question": "According to the notification, what is the cutoff marks for General category Prelim?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Not separately specified (varies by performance)",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 35,
+      "Category": "Hallucination-Risk",
+      "Question": "What is the specific name of Paper II in Group I Main exam?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "General Studies and General Aptitude",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 36,
+      "Category": "Comparison",
+      "Question": "How does the syllabus structure differ between Group I Main and Group II Main?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I has 4 papers (750 marks), Group II has 2 papers (300-400 marks)",
+      "Correct": true,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 37,
+      "Category": "Comparison",
+      "Question": "What is the key difference between Group I Prelim and Group I Main exam?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Prelim is objective (MCQ), Main is descriptive essay-based",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 38,
+      "Category": "Comparison",
+      "Question": "How do the eligibility requirements differ for Group I and Group IV?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I requires degree, Group IV requires 12th pass",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 39,
+      "Category": "Comparison",
+      "Question": "What is the difference in exam pattern between Group I and Group II?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I: Prelim + Main + Interview, Group II: Prelim + Main + Interview (same pattern)",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 40,
+      "Category": "Comparison",
+      "Question": "How does the notification process differ for Group I vs Group IV?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Group I is notified once annually, Group IV may vary",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 41,
+      "Category": "Definition",
+      "Question": "What is the purpose of Paper I (Tamil Eligibility Test) in Group I Main exam?",
+      "Generated_Answer": "Based on the provided documents (",
+      "Expected_Answer": "Qualifying paper only - marks NOT counted for final ranking",
+      "Correct": false,
+      "Confidence": 0.3350902795791626
+    },
+    {
+      "Q_ID": 42,
+      "Category": "Definition",
+      "Question": "What does 'Benchmark Disability' mean in TNPSC context?",
+      "Generated_Answer": "Based on the provided documents, **\u201cPerson with Benchmark Disability\u201d** means:\n\n* A person with **not less than forty percent (40%)** of a specified disability where the specified disability has not been defined in measurable terms, and includes a person with disability where the specified disability has been defined in measurable terms;\n* As certified by the",
+      "Expected_Answer": "Physical or visual disability as per specified criteria",
+      "Correct": false,
+      "Confidence": 0.7845104932785034
+    },
+    {
+      "Q_ID": 43,
+      "Category": "Definition",
+      "Question": "What is the significance of 'Optional Subject' in Group I Main exam?",
+      "Generated_Answer": "Error: Server disconnected without sending a response.",
+      "Expected_Answer": "Choice of specialized subject for Paper IV",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 44,
+      "Category": "Definition",
+      "Question": "What does 'Destitute Widow' category refer to in reservations?",
+      "Generated_Answer": "Error: [Errno 11001] getaddrinfo failed",
+      "Expected_Answer": "Widow without means of support, eligible for 1% reservation",
+      "Correct": true,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 45,
+      "Category": "Definition",
+      "Question": "What is meant by 'Preliminary Examination'?",
+      "Generated_Answer": "Error: [Errno 11001] getaddrinfo failed",
+      "Expected_Answer": "First stage of selection involving objective type questions (MCQ)",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 46,
+      "Category": "Procedure",
+      "Question": "List the main stages of the Group I selection process from preliminary to final recruitment.",
+      "Generated_Answer": "Error: [Errno 11001] getaddrinfo failed",
+      "Expected_Answer": "Preliminary, Main Exam, Interview, Counselling",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 47,
+      "Category": "Procedure",
+      "Question": "What is the procedure for applying for Group I Services?",
+      "Generated_Answer": "Error: [Errno 11001] getaddrinfo failed",
+      "Expected_Answer": "Online application through TNPSC website, fee payment, document upload",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 48,
+      "Category": "Procedure",
+      "Question": "How are qualified candidates selected after Main exam?",
+      "Generated_Answer": "Based on the provided documents, the selection of candidates",
+      "Expected_Answer": "Based on merit list prepared from Main + Interview marks, followed by counselling",
+      "Correct": false,
+      "Confidence": 0.7230486273765564
+    },
+    {
+      "Q_ID": 49,
+      "Category": "Procedure",
+      "Question": "What is the document verification process after Main exam?",
+      "Generated_Answer": "Error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman",
+      "Expected_Answer": "Shortlisted candidates verify educational and eligibility documents before interview",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 50,
+      "Category": "Procedure",
+      "Question": "What happens if a candidate fails to appear for interview?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Candidature cancelled, cannot be considered for recruitment",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 51,
+      "Category": "Eligibility",
+      "Question": "Can a candidate with a Bachelor's degree in Commerce appear for the Assistant Commissioner (Commercial Taxes) post in Group I Services?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Yes, Bachelor's degree qualifies but B.Com + B.L. + Diploma in Taxation Laws is preferred",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 52,
+      "Category": "Eligibility",
+      "Question": "What is the minimum educational qualification for Group I Services?",
+      "Generated_Answer": "Error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman",
+      "Expected_Answer": "Bachelor's degree from recognized university",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 53,
+      "Category": "Eligibility",
+      "Question": "Are PWD (Person with Disability) candidates exempt from age limit?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Yes, age relaxation of 10 years granted",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 54,
+      "Category": "Eligibility",
+      "Question": "Can a person with citizenship of another country appear for Group I?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "No, Indian citizenship required",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 55,
+      "Category": "Eligibility",
+      "Question": "What is the minimum age limit for appearing in Group I Services?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "21 years",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 56,
+      "Category": "General",
+      "Question": "According to the 2026 Annual Planner, how many TNPSC Group examinations are scheduled?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "6 total examinations",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 57,
+      "Category": "General",
+      "Question": "What is the full form of TNPSC?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Tamil Nadu Public Service Commission",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 58,
+      "Category": "General",
+      "Question": "How often is Group I exam conducted according to Annual Planner?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Once per year",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 59,
+      "Category": "General",
+      "Question": "What is the purpose of TNPSC exams?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "Recruitment of candidates for Tamil Nadu government services",
+      "Correct": false,
+      "Confidence": 0.0
+    },
+    {
+      "Q_ID": 60,
+      "Category": "General",
+      "Question": "How many TNPSC service groups exist?",
+      "Generated_Answer": "Error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please ",
+      "Expected_Answer": "4 main groups (Group I, II, III, IV)",
+      "Correct": true,
+      "Confidence": 0.0
+    }
+  ],
+  "accuracy": 0.06666666666666667,
+  "correct": 4
+}

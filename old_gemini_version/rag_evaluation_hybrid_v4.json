@@ -1,0 +1,258 @@
+{
+  "total_questions": 25,
+  "method": "Hybrid_v4",
+  "questions": [
+    {
+      "Q_ID": 1,
+      "Category": "Exact-Term",
+      "Question": "What is the maximum age limit for Group I Services as on 01.07.2024?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "34 years (35 years for ACCT with B.L. degree)",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 2,
+      "Category": "Exact-Term",
+      "Question": "How many total vacancies are notified for Group I Services (Notification 4/2024)?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "90 vacancies across 7 posts",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 3,
+      "Category": "Exact-Term",
+      "Question": "What is the preliminary exam date for Group I Services?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "13.07.2024, 09:30 AM - 12:30 PM",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 4,
+      "Category": "Exact-Term",
+      "Question": "What is the passing score for Tamil Eligibility Test in Group I Main exam?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "40 marks (minimum qualifying)",
+      "Correct": true,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 5,
+      "Category": "Exact-Term",
+      "Question": "How many papers are there in Group I Main examination?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "4 papers (Paper I-IV) + Interview",
+      "Correct": true,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 6,
+      "Category": "Exact-Term",
+      "Question": "What is the total marks for Group I Main exam (written + interview)?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "850 marks (750 written + 100 interview)",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 7,
+      "Category": "Exact-Term",
+      "Question": "When is the next Group I exam scheduled according to Annual Planner 2026?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Notification: 23.06.2026, Exam commencement: 06.09.2026",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 8,
+      "Category": "Exact-Term",
+      "Question": "What is the minimum qualifying score for General Studies in Group I Preliminary exam for SC/ST category?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "90 marks",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 9,
+      "Category": "Exact-Term",
+      "Question": "How many days of examination for Group IV Services as per Annual Planner?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "1 day",
+      "Correct": true,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 10,
+      "Category": "Exact-Term",
+      "Question": "What is the height requirement for DSP (Male) in Group I Services?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "165 cm with 86 cm chest (normal) + 5 cm expansion",
+      "Correct": true,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 11,
+      "Category": "Multi-Hop",
+      "Question": "What is the key difference in maximum age between Group I and Group IV services for general category?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Group I: 34 years, Group IV: 32 years",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 12,
+      "Category": "Multi-Hop",
+      "Question": "Which examination has higher total written marks: Group I Main or Group II Main?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Group I: 750 marks, Group II: 300 marks",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 13,
+      "Category": "Multi-Hop",
+      "Question": "How does the preliminary exam qualification percentage for SC/ST differ between Group I and Group II?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Group I: 90 marks, Group II: varies by classification",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 14,
+      "Category": "Multi-Hop",
+      "Question": "Which group allows higher age relaxation for SC/ST candidates: Group I or Group II?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Both allow approximately +5 years",
+      "Correct": true,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 15,
+      "Category": "Multi-Hop",
+      "Question": "Comparing Group I and Group IV exam fees, what is the total cost for both Preliminary exams?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Rs. 200 total (100 + 100)",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 16,
+      "Category": "Hallucination-Risk",
+      "Question": "According to Section 2.1 of Notification No. 4/2024, what is the minimum educational qualification for Deputy Collector post?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Degree from University incorporated by Act of Central/State Legislature",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 17,
+      "Category": "Hallucination-Risk",
+      "Question": "What does the Selection Schedule (as of 31.07.2026) state about the counselling status for Group I Services exam?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Counselling completed",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 18,
+      "Category": "Hallucination-Risk",
+      "Question": "According to the Annual Planner, on what exact date will the notification for Group IV Services 2026 be released?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "06.10.2026",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 19,
+      "Category": "Hallucination-Risk",
+      "Question": "What is the exact number of reservation percentage for Backward Class (BC) in Group I Services?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "26.5%",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 20,
+      "Category": "Hallucination-Risk",
+      "Question": "Which examination according to Selection Schedule has results NOT published due to High Court interim order?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Combined Technical Services Exam (Interview posts)-II",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 21,
+      "Category": "Comparison",
+      "Question": "How does the syllabus structure differ between Group I Main and Group II Main?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Group I has 4 papers (750 marks), Group II has 2 papers (300-400 marks)",
+      "Correct": true,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 22,
+      "Category": "Definition",
+      "Question": "What is the purpose of Paper I (Tamil Eligibility Test) in Group I Main exam?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Qualifying paper only - marks NOT counted for final ranking",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 23,
+      "Category": "Procedure",
+      "Question": "List the main stages of the Group I selection process from preliminary to final recruitment.",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Preliminary, Main Exam, Interview, Counselling",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v2"
+    },
+    {
+      "Q_ID": 24,
+      "Category": "Eligibility",
+      "Question": "Can a candidate with a Bachelor's degree in Commerce appear for the Assistant Commissioner (Commercial Taxes) post in Group I Services?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "Yes, Bachelor's degree qualifies but B.Com + B.L. + Diploma in Taxation Laws is preferred",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    },
+    {
+      "Q_ID": 25,
+      "Category": "General",
+      "Question": "According to the 2026 Annual Planner, how many TNPSC Group examinations are scheduled?",
+      "Generated_Answer": "Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-pro is not found for API versio",
+      "Expected_Answer": "6 total examinations",
+      "Correct": false,
+      "Confidence": 0.0,
+      "Prompt_Version": "v1"
+    }
+  ],
+  "accuracy": 0.24,
+  "correct": 6
+}
